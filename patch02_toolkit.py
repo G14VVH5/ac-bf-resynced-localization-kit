@@ -19,10 +19,9 @@ Two commands:
             python patch02_toolkit.py pack DataPC_boot_patch_02.forge \
                    --fd8 ui_gr.bin --fd9 dlg_gr.bin -o MyMod_patch_02.forge
 
-To turn a translated TSV back into a .bin you need a LocalizationPackage builder
-that can rebuild the grammar dictionary (Re-Pair) so long lines don't overflow
-the 65535-byte block limit. Ask G14VVH5 for `locpkg_rebuild.py` if your language
-needs it (accented Latin usually does).
+To turn a translated TSV back into a .bin use locpkg_build.py (same folder):
+it rebuilds the grammar dictionary (Re-Pair) so your text fits the 65535-byte
+block limit, and verifies the result with a full round-trip decode.
 
 Font atlases: for a Latin-alphabet language you do NOT touch them — the base
 game font already covers Latin. Just translate the two text resources.
