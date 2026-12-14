@@ -9,11 +9,18 @@ Made by [G14VVH5](https://github.com/G14VVH5) — author of the Greek localizati
 
 ## Game version
 
-The shell matches the **October 28, 2026 game update** (UI text: **12,057** strings,
-dialogue: **8,950** strings). If you dumped **11,939** UI strings, your text comes from the
-older September build: re-dump from this shell. Your existing translations carry over,
-because the keys did not change. The update only added 118 new UI strings (New Game+,
-Nightmare difficulty, new cosmetics, Free Trial) and edited 8.
+The shell matches the **December, 2026 game update** (`DataPC_boot_patch_01.forge` =
+3,022,094,336 bytes; UI text: **12,063** strings, dialogue: **8,950** strings).
+
+| Game update | UI strings | Shell |
+|---|---|---|
+| September 2026 | 11,939 | not provided |
+| October 28, 2026 | 12,057 | previous release |
+| December 14, 2026 | 12,063 | **this one** |
+
+Your existing translations carry over, because the keys did not change. The December update
+added 6 UI strings (Brotherhood Compass, Creed 20 Outfit and their descriptions, "Press any button",
+"Game will return to Memories") and fixed a typo in 1. Dialogue and font atlases are unchanged.
 
 ## What's here
 
